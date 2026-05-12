@@ -1,12 +1,135 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
- <meta charset="UTF-8">
- <title>Moja Wizytówka</title>
- <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Fullstack Developer | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
- <header><h1>Moja Wizytówka - Portfolio</h1></header>
- <main>Moja wizytówka...</main>
+    <div class="star-background">
+        <div class="stars"></div>
+        <div class="shooting-stars-container"></div>
+    </div>
+    
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <nav class="navbar">
+        <div class="logo">DEV<span>.</span>PRO</div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Start</a></li>
+            <li><a href="#about" class="nav-link">O mnie</a></li>
+            <li><a href="#experience" class="nav-link">Doświadczenie</a></li>
+            <li><a href="#projects" class="nav-link">Projekty</a></li>
+            <li><a href="#contact" class="nav-link">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h2 class="hero-subtitle">Senior Software Engineer</h2>
+            <h1 class="hero-title">Buduję systemy, które <span class="blue-gradient">skalują biznes.</span></h1>
+            <p class="hero-description">Specjalista w projektowaniu rozproszonych architektur i systemów o wysokiej dostępności. Przekuwam złożone problemy w elegancki kod.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">Zobacz projekty</a>
+                <a href="#contact" class="btn btn-outline">Kontakt</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                </div>
+                <div class="code-body">
+                    <pre><code><span class="keyword">class</span> <span class="variable">SeniorDeveloper</span> {
+  <span class="keyword">constructor</span>() {
+    <span class="variable">this</span>.focus = <span class="string">'Scalability'</span>;
+    <span class="variable">this</span>.values = [<span class="string">'CleanCode'</span>, <span class="string">'SOLID'</span>];
+  }
+  
+  <span class="keyword">deploy</span>(app) {
+    <span class="keyword">return</span> <span class="string">`🚀 ${app} is live!`</span>;
+  }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">O mnie</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Z ponad 8-letnim doświadczeniem w inżynierii oprogramowania, skupiam się na dostarczaniu wartości biznesowej poprzez technologię. Specjalizuję się w ekosystemie Node.js, React oraz architekturach chmurowych (AWS/Azure).</p>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-num">8+</span>
+                        <p>Lat expa</p>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">50+</span>
+                        <p>Projektów</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section bg-alt">
+        <h2 class="section-title">Doświadczenie</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Lead Fullstack Developer</h3>
+                    <span class="date">2021 - Obecnie | Techcorp</span>
+                    <p>Zarządzanie zespołem, projektowanie architektury mikroserwisów i optymalizacja procesów CI/CD.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Senior Software Engineer</h3>
+                    <span class="date">2018 - 2021 | GlobalSoft</span>
+                    <p>Rozwój platformy e-commerce obsługującej 1M+ użytkowników miesięcznie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Wybrane Projekty</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>SaaS Analytics Platform</h3>
+                <p>Narzędzie do analizy danych w czasie rzeczywistym z wykorzystaniem WebSockets i ClickHouse.</p>
+                <div class="tags"><span>React</span> <span>Node.js</span> <span>Redis</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Fintech Gateway</h3>
+                <p>Bezpieczny system procesowania płatności zgodny ze standardami PCI-DSS.</p>
+                <div class="tags"><span>Go</span> <span>PostgreSQL</span> <span>Docker</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="contact-card">
+            <h2 class="section-title">Napisz do mnie</h2>
+            <p>Szukasz eksperta do swojego zespołu lub projektu? Skontaktuj się!</p>
+            <br>
+            <a href="mailto:twoj@email.com" class="btn btn-primary">Wyślij wiadomość</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
